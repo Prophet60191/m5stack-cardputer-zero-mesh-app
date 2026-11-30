@@ -378,3 +378,10 @@ implementation, installation or temporary-device cleanup is outstanding. Both
 91308d6 CI 46021801767 and 85ede1b CI 46023158946 pass both jobs; user-guide CI
 46021801987 also passes. Older pending-CI notes above are superseded. Preserve
 ignored builds/private rollback evidence and other projects' uncommitted work.
+
+## Publication privacy
+
+Use the owner's GitHub handle `Prophet60191` and GitHub no-reply address for
+owner attribution and package/commit contact. Do not publish the owner's legal
+name or personal email in source, licenses, documentation, PDFs, archives,
+installer metadata or Git authorship. Preserve other contributors' attribution.
