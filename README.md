@@ -145,11 +145,21 @@ TX or location settings. The daemon API remains confined to loopback.
 They cover obtaining/verifying the candidate, transferring it, first launch,
 upgrades, private backups, rollback, troubleshooting and removal.
 
-0.1.26 is a **candidate**, not a public release or Store listing. Its
-[source CI run](https://github.com/Prophet60191/m5stack-cardputer-zero-mesh-app/actions/runs/46014468424)
-and exact installed package are distinguished in the installation guide and
-[UI qualification record](docs/ui-checkup.md). Older published
-candidates use the earlier dependency arrangement; do not mix their instructions.
+0.1.26 is a **candidate**, not a public release or Store listing, and it is
+**not on the Releases page yet**. To get it today:
+
+- **Installer:** the `cardputerzero-mesh-debian13-arm64` artifact from
+  [CI run 46021801767](https://github.com/Prophet60191/m5stack-cardputer-zero-mesh-app/actions/runs/46021801767)
+  (built from source `91308d6`). Downloading it needs a free GitHub account, and
+  GitHub deletes it after 2027-02-25. Check it against the included `SHA256SUMS`;
+  [step 1 of the installation guide](docs/install.md#1-get-the-correct-installer)
+  has the commands.
+- **No handheld?** Build the desktop simulator instead; see [Building](docs/build.md#desktop-simulator).
+
+The `v0.1.14-rc.1` pre-release on the Releases page is an older candidate with the
+earlier dependency arrangement; do not mix its instructions with these. The CI build
+and the exact package installed during qualification have separate hashes; the
+installation guide and [UI qualification record](docs/ui-checkup.md) tell them apart.
 
 On the supported Debian 13 arm64 image, with the verified installer on the device:
 
