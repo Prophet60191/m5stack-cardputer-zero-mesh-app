@@ -12,7 +12,7 @@ set(APP_DEBIAN_REVISION "rev1" CACHE STRING "Debian package revision/vendor suff
 set(APP_DEBIAN_ARCHITECTURE "arm64" CACHE STRING "Debian package architecture")
 # Deliberately a placeholder: the store rejects packages whose Maintainer is
 # still a template/M5Stack identity, so set your own name and email here.
-set(APP_MAINTAINER "Prophet60191 <Prophet60191@users.noreply.github.com>" CACHE STRING "Debian package maintainer")
+set(APP_MAINTAINER "Prophet60191 <153745788+Prophet60191@users.noreply.github.com>" CACHE STRING "Debian package maintainer")
 set(APP_PACKAGE_DESCRIPTION "Meshtastic client for the M5Stack CardputerZero" CACHE STRING "Debian package summary")
 # Off by default: the app launches from the APPLaunch grid as the logged-in
 # user. The optional service runs as APP_SERVICE_USER (never root) if enabled.
