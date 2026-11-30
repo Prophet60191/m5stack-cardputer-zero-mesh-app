@@ -244,3 +244,12 @@ containers cannot establish fresh device permissions, camera/SPI/GPIO behavior,
 physical cold power or every handset/network path. USB GPS/SIM and the other
 explicit acceptance limits remain deferred. Builders/exporters never publish,
 start RF or sign into an account automatically.
+
+## Privacy maintenance — 2026-11-30
+
+Earlier name-bearing release downloads are withdrawn. The upgrade-test fixture
+is a separately hashed privacy-only repack at `v0.1.8-privacy.1`; it keeps the
+original compiled executable and package version, replacing owner-identifying
+metadata/notices and updating payload checksums. It is a regression fixture,
+not a newly device-qualified runtime or a replacement for an installed artifact.
+The workflow, wrapper and upgrade check pin the same sanitized installer hash.

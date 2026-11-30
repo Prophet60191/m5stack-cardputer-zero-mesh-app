@@ -35,7 +35,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Prophet60191/m5stack-cardputer-zero-app-guide
-          ref: 2dcf438d7acfe29054b76c3b612ce84ceb02226a
+          ref: 6447ae9340b7a0b30bea70c4432960737a190fee
           path: build/store-guide
           persist-credentials: false
       - name: Check out reviewed Store policy and catalog
@@ -48,8 +48,8 @@ jobs:
       - name: Fetch and verify the published upgrade baseline
         run: |
           mkdir -p "$RUNNER_TEMP/cz-baseline"
-          curl --fail --location --retry 3 https://github.com/Prophet60191/m5stack-cardputer-zero-mesh-app/releases/download/v0.1.8-rc.1/cardputerzero-mesh_0.1.8_rev1_arm64.deb -o "$RUNNER_TEMP/cz-baseline/mesh-0.1.8.deb"
-          printf '%s  %s\n' 8ff56073d45b43ed1cd1212f46bbdfcc9e345219c0897fbdf97d5fac2ad7b3b4 "$RUNNER_TEMP/cz-baseline/mesh-0.1.8.deb" | sha256sum -c -
+          curl --fail --location --retry 3 https://github.com/Prophet60191/m5stack-cardputer-zero-mesh-app/releases/download/v0.1.8-privacy.1/cardputerzero-mesh_0.1.8_rev1_arm64-privacy.deb -o "$RUNNER_TEMP/cz-baseline/mesh-0.1.8.deb"
+          printf '%s  %s\n' 995b363a03c0d0e09b3b039bee8f1bcb3c593b9b9a5be196f19ffaa89933a257 "$RUNNER_TEMP/cz-baseline/mesh-0.1.8.deb" | sha256sum -c -
       - name: Fetch qualified LVGL source
         run: |
           git init --quiet "$RUNNER_TEMP/lvgl"

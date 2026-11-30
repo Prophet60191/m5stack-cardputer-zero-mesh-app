@@ -54,7 +54,7 @@ systemd-analyze verify /usr/lib/systemd/system/cardputerzero-mesh-firewall.servi
 # Exercise the real upgrade archive, including removal of the old wrapper/unit.
 # The trusted baseline is downloaded/checksummed before this offline container.
 test -n "${CZ_MESH_UPGRADE_BASELINE:-}"
-test "$(sha256sum "$CZ_MESH_UPGRADE_BASELINE" | cut -d ' ' -f 1)" = 8ff56073d45b43ed1cd1212f46bbdfcc9e345219c0897fbdf97d5fac2ad7b3b4
+test "$(sha256sum "$CZ_MESH_UPGRADE_BASELINE" | cut -d ' ' -f 1)" = 995b363a03c0d0e09b3b039bee8f1bcb3c593b9b9a5be196f19ffaa89933a257
 mesh_saved_config=$(sha256sum /etc/cardputerzero-mesh.conf | cut -d ' ' -f 1)
 dpkg --path-include='/usr/share/doc/*' -i "$CZ_MESH_UPGRADE_BASELINE"
 test -e /usr/bin/mesh-launch

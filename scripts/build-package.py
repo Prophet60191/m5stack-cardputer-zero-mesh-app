@@ -75,10 +75,10 @@ def main():
     if not old.exists():
         if a.offline:raise ValueError('Offline upgrade baseline is missing')
         import urllib.request,hashlib
-        url='https://github.com/Prophet60191/m5stack-cardputer-zero-mesh-app/releases/download/v0.1.8-rc.1/cardputerzero-mesh_0.1.8_rev1_arm64.deb'
+        url='https://github.com/Prophet60191/m5stack-cardputer-zero-mesh-app/releases/download/v0.1.8-privacy.1/cardputerzero-mesh_0.1.8_rev1_arm64-privacy.deb'
         with urllib.request.urlopen(url,timeout=30) as stream:old.write_bytes(stream.read(32*1024*1024))
     import hashlib
-    if hashlib.sha256(old.read_bytes()).hexdigest()!='8ff56073d45b43ed1cd1212f46bbdfcc9e345219c0897fbdf97d5fac2ad7b3b4':raise ValueError('Upgrade baseline checksum mismatch')
+    if hashlib.sha256(old.read_bytes()).hexdigest()!='995b363a03c0d0e09b3b039bee8f1bcb3c593b9b9a5be196f19ffaa89933a257':raise ValueError('Upgrade baseline checksum mismatch')
     (cache/'python').mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='runtime-stage-',dir=out) as temp:
         stage=Path(temp)

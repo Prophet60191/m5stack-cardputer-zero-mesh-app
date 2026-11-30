@@ -11,7 +11,7 @@ set(APP_DISPLAY_NAME "Cardputer Zero Mesh" CACHE STRING "Human-readable applicat
 set(APP_DEBIAN_REVISION "rev1" CACHE STRING "Debian package revision/vendor suffix")
 set(APP_DEBIAN_ARCHITECTURE "arm64" CACHE STRING "Debian package architecture")
 # Preserve the explicit project maintainer; template identities fail Store checks.
-set(APP_MAINTAINER "Prophet60191 <Prophet60191@users.noreply.github.com>" CACHE STRING "Debian package maintainer")
+set(APP_MAINTAINER "Prophet60191 <153745788+Prophet60191@users.noreply.github.com>" CACHE STRING "Debian package maintainer")
 set(APP_PACKAGE_DESCRIPTION "Meshtastic client for the M5Stack CardputerZero" CACHE STRING "Debian package summary")
 # Off by default: the app launches from the APPLaunch grid as the logged-in
 # user. The optional service runs as APP_SERVICE_USER (never root) if enabled.
